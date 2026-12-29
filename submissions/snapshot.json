@@ -3,16 +3,16 @@
   "content_id": "forward-deployed-engineer",
   "content_version": "1.0.2",
   "course_commit": "29e4edfff31eb82f9ea7b401ebed80162f718635",
-  "generated_at": "2026-12-29T10:02:56Z",
+  "generated_at": "2026-12-29T10:03:37Z",
   "installation_id": "517e30be-2517-4d97-98a4-3b22ea698c33",
   "integrity_flags": [],
-  "log_head_hash": "5f80962481778a0d1b5cfcc1f37064f474dae562712b1748305e2208e60f1584",
-  "log_head_seq": 2,
-  "previous_commit": null,
-  "previous_snapshot_hash": null,
+  "log_head_hash": "01d7ecbb9b6035873d77f60324c80e22c30dd0d7434596c0f6795202fb83d10c",
+  "log_head_seq": 3,
+  "previous_commit": "05c2ae7d2f978436ecce2fe2a0a20cc34c5845af",
+  "previous_snapshot_hash": "922bcf9d5d9c1aa476c5bbe7a6ac61d92a170a3d790b69f865cb329b86efc9f4",
   "sealed_count": 0,
   "sealed_head_sha256": null,
-  "snapshot_id": "745c8a44-6bb7-4d94-bb03-653852ec38ab",
+  "snapshot_id": "c2f08733-e044-4aaf-85f8-0d4519ff2441",
   "snapshot_schema_version": "1.0",
   "summary": {
     "achievements": [
@@ -50,9 +50,12 @@
           },
           {
             "activity_id": "d1-order-of-lines",
-            "attempts": 0,
-            "best_score": null,
-            "passed": false
+            "attempts": 1,
+            "best_score": {
+              "max": 1,
+              "score": 1
+            },
+            "passed": true
           },
           {
             "activity_id": "d1-print-heading",
@@ -130,7 +133,7 @@
             "passed": false
           }
         ],
-        "activities_passed": 1,
+        "activities_passed": 2,
         "activities_total": 17,
         "best_assessment": null,
         "module_id": "d01-first-program"
@@ -2942,7 +2945,7 @@
         "module_id": "d27-final-project"
       }
     ],
-    "xp_total": 5
+    "xp_total": 10
   },
   "work_files": []
 }
