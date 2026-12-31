@@ -1,18 +1,18 @@
 {
-  "app_version": "0.8.1",
+  "app_version": "0.8.2",
   "content_id": "forward-deployed-engineer",
   "content_version": "1.0.2",
   "course_commit": "29e4edfff31eb82f9ea7b401ebed80162f718635",
-  "generated_at": "2026-12-29T13:46:16Z",
+  "generated_at": "2026-12-31T05:34:38Z",
   "installation_id": "517e30be-2517-4d97-98a4-3b22ea698c33",
   "integrity_flags": [],
-  "log_head_hash": "3073c775996fff3993cc36771c5ac468d5f83903ce4648622306830b3f057e14",
-  "log_head_seq": 9,
-  "previous_commit": "62e5c0da2f0598f5346d2aebedc5ce3c70a23ff9",
-  "previous_snapshot_hash": "bcf6b98403f9ddb9f375653f128803647edba913ca161dd8587610f42d89115f",
+  "log_head_hash": "f8a6e7d0d8a0d2e82bc1cb8be2b1fe697ad719f0bd8cb706bdecbc0e7e6876cc",
+  "log_head_seq": 10,
+  "previous_commit": "2639725bb3e7b37d62e975784d860d96957e62f3",
+  "previous_snapshot_hash": "15551ea3736f921358b4a779a4f13505f9607b2c42a9c7dc41441bcbdd34d2b1",
   "sealed_count": 0,
   "sealed_head_sha256": null,
-  "snapshot_id": "65443c1a-eff7-4980-95e2-28d2d8b889e8",
+  "snapshot_id": "5a2d9fb8-9115-414f-a0d0-d4dfea65aec9",
   "snapshot_schema_version": "1.0",
   "summary": {
     "achievements": [
@@ -26,9 +26,12 @@
         "activities": [
           {
             "activity_id": "d1-daily-report",
-            "attempts": 0,
-            "best_score": null,
-            "passed": false
+            "attempts": 1,
+            "best_score": {
+              "max": 3,
+              "score": 3
+            },
+            "passed": true
           },
           {
             "activity_id": "d1-fill-variables",
@@ -151,7 +154,7 @@
             "passed": false
           }
         ],
-        "activities_passed": 8,
+        "activities_passed": 9,
         "activities_total": 17,
         "best_assessment": null,
         "module_id": "d01-first-program"
@@ -2963,9 +2966,10 @@
         "module_id": "d27-final-project"
       }
     ],
-    "xp_total": 37
+    "xp_total": 42
   },
   "work_files": [
+    "work/d01-first-program/d1-daily-report.py.age",
     "work/d01-first-program/d1-fix-join.py.age",
     "work/d01-first-program/d1-fix-quotes.py.age",
     "work/d01-first-program/d1-print-heading.py.age",
